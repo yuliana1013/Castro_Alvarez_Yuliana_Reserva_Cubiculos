@@ -1,0 +1,51 @@
+:root {
+  --color-primario: #1e3a8a;
+  --color-primario-oscuro: #172554;
+  --color-secundario: #0d9488;
+  --color-secundario-suave: #f0fdfa;
+  --fondo-general: #f1f5f9;
+  --fondo-tarjeta: #ffffff;
+  --texto-principal: #0f172a;
+  --texto-secundario: #475569;
+  --borde-suave: #e2e8f0;
+  --sombra-tarjeta: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  background-color: var(--fondo-general);
+  color: var(--texto-principal);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.contenedor-principal {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* Reglas responsivas generales */
+@media (max-width: 960px) {
+  .contenedor-principal {
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  html {
+    font-size: 15px;
+  }
+
+  .contenedor-principal {
+    padding: 0 0.75rem;
+  }
+}

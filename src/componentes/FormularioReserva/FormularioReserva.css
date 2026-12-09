@@ -1,0 +1,66 @@
+.panel-formulario {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde-suave);
+  border-radius: 16px;
+  padding: 1.75rem;
+  box-shadow: var(--sombra-tarjeta);
+  position: sticky;
+  top: 1.5rem;
+}
+
+.panel-formulario h2 {
+  font-size: 1.35rem;
+  color: var(--color-primario);
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.caja-vacia {
+  background-color: #f8fafc;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 2rem 1.25rem;
+  text-align: center;
+  color: var(--texto-secundario);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.banner-seleccionado {
+  background-color: var(--color-secundario-suave);
+  border: 1px solid #99f6e4;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.banner-info span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--color-secundario);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.banner-info strong {
+  font-size: 1.05rem;
+  color: var(--texto-principal);
+}
+
+.formulario-campos {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+@media (max-width: 960px) {
+  .panel-formulario {
+    position: static;
+  }
+}
